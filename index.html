@@ -33,8 +33,8 @@ nav,.brand{display:flex;align-items:center;gap:12px}
 nav,.stage button,.stage #card-area{pointer-events:auto}
 .brand{font-size:18px;letter-spacing:.16em;font-weight:bold;text-shadow:0 1px 8px #060712}
 .brand svg{color:#ffd387;width:34px;height:34px}.brand span{font:500 25px Georgia,serif;letter-spacing:.04em}.brand i{height:16px;border-left:1px solid #ffdf91b0}
-.round,#edit,.glass{background:#09112688;border:1px solid #fce1a65c;backdrop-filter:blur(5px);border-radius:50px;color:#ffedc7}
-.round{width:44px;height:44px;position:relative}#edit{padding:0 20px;font-size:16px;letter-spacing:.1em}
+.round,.glass{background:#09112688;border:1px solid #fce1a65c;backdrop-filter:blur(5px);border-radius:50px;color:#ffedc7}
+.round{width:44px;height:44px;position:relative}
 .muted:after{position:absolute;content:'';height:1.6px;border-radius:2px;width:24px;background:currentColor;rotate:45deg;box-shadow:0 -1px 1px #09132e}
 .invitation{position:absolute;top:42%;width:100%;transform:translateY(-50%);text-align:center;user-select:none;text-shadow:0 2px 7px #0d112a,0 0 20px #060920}
 .address,.signature{display:flex;align-items:center;justify-content:center;gap:1em;line-height:1.7;letter-spacing:.18em;font-size:clamp(17px,1.61vw,26px);font-weight:500;color:#ffebbd}
@@ -77,18 +77,9 @@ dialog::backdrop{background:#02092194;backdrop-filter:blur(5px)}
 .paper h2{color:#732a1d;font-size:25px}.close{width:44px;position:absolute;right:10px;top:10px}.paper .main-action,.outline{box-shadow:none;font-size:16px;min-height:48px;padding:0 24px;letter-spacing:.06em}
 #wish{text-align:center;max-width:380px;border:5px double #c69757}#wish p,#copybox p{margin:18px 0 25px;font-size:18px;line-height:1.9;overflow-wrap:anywhere}
 .sun{width:50px;height:50px;color:#bb692e;margin-bottom:12px}
-.editor-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
-.names,.styles,.caption,.writer-actions{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.names label,.styles label,.writer-actions button{flex:1;min-width:0}
 input,select,textarea{background:#fffbf4;border:1px solid #d7c19e;font-size:16px;padding:10px 12px;color:#362219;border-radius:7px;outline:none;min-width:0}
 input,textarea{display:block;width:100%;margin-top:4px;line-height:1.6}
-textarea{resize:vertical}.caption{margin:14px 0 6px}
-select{max-width:60%;appearance:none;padding:7px 31px 7px 12px;background:url("data:image/svg+xml,%3Csvg width='14' height='8' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1 L7 7 L13 1' fill='none' stroke='%23953c23' stroke-width='1.6'/%3E%3C/svg%3E") right 10px center no-repeat;color:#893824;font-size:15px;cursor:pointer}
-fieldset{border:0;margin:16px 0 12px;padding:0;min-width:0}legend{margin-bottom:6px}label,summary{cursor:pointer}
-.styles input{position:absolute;opacity:0;width:1px}.styles span{display:block;text-align:center;padding:10px 0;border-radius:6px;font-size:15px;box-shadow:inset 0 0 0 1px #cc935e66;background:#f9e5be}
-.styles label:first-child span{background:#172745;color:#ffe5ae}.styles label:nth-child(2) span{background:#8a271a;color:#ffe8b8}
-.styles input:checked+span,.styles input:focus-visible+span{outline:2px solid #b74929;outline-offset:2px}
-#notes{margin-top:18px;font-size:15px}#notes label{display:block;margin-top:10px}.tip{font-size:14px;color:#755c47;margin:13px 0 20px}.outline{border:1px solid #9a4731;border-radius:8px;color:#8f3826}
+textarea{resize:vertical}
 #copybox textarea{margin-bottom:17px}#big{position:fixed;background:none;color:white;width:100%;padding:0;text-align:center;max-height:100%;max-width:none}
 #big::backdrop{background:#030616ea}#big p{padding:18px 38px 18px 0;font-size:14px}#download{color:#ffe0a6;text-underline-offset:4px}#big .close{position:fixed;right:12px;top:12px;z-index:2;background:#0c1533ee}#big img{display:block;width:min(100%,640px);height:auto;margin:auto}
 #toast{position:fixed;top:14%;left:50%;z-index:10;transform:translateX(-50%);background:#0a142ef2;box-shadow:0 4px 32px #0d0e244f;color:#fff9e9;border:1px solid #ffca737a;padding:10px 19px;font-size:16px;border-radius:12px;width:max-content;max-width:90%;text-align:center}
@@ -96,10 +87,10 @@ body:not(.still) .stage:not([hidden]),body:not(.still) dialog[open],body:not(.st
 @keyframes appear{from{opacity:0}to{opacity:1}}
 .still *{animation:none!important;transition:none!important}
 @media(max-aspect-ratio:1/1){h1{width:min(76vw,65vh);margin:3.2vh auto 2.2vh}h1 em{right:-6%;font-size:clamp(11px,2.8vw,16px)}.address{font-size:clamp(16px,4vw,23px);letter-spacing:.1em;gap:.55em}.address i{width:7vw}.signature{font-size:17px}.invitation{top:43%}.actions{top:67%}#show .actions{top:calc(53% + min(22vw,21vh));transform:translate(-50%,0)}#cluster{width:92%;height:37%;top:28%}.star-heading{top:16%}#card-area{bottom:max(19%,calc(142px + env(safe-area-inset-bottom)))}}
-@media(max-width:600px){header{inset:max(16px,env(safe-area-inset-top)) 16px auto}nav,.brand{gap:8px}.brand{font-size:15px;letter-spacing:.08em}.brand span{font-size:21px}.brand svg{width:27px;height:27px}#edit,.round{min-height:38px;height:38px;font-size:14px}.round{width:38px}#edit{letter-spacing:0;gap:6px;padding:0 12px}.paper{padding:26px 20px}.paper .main-action,.outline{padding:0 8px}#wish .main-action{padding:0 24px}.styles{gap:8px}.styles span{font-size:14px}.main-action{min-height:52px;font-size:17px;padding:0 23px}#light{min-width:230px}.star{font-size:16px}#home{bottom:max(10px,env(safe-area-inset-bottom))}.brand i{height:13px}.card-actions button{padding-inline:21px}#postcard{width:100%}}
-@media(max-width:365px){.brand svg,.brand i{display:none}.brand span{margin-right:3px}.address{font-size:15px}.star-heading{top:14%}h1 em{font-size:10px}.names{gap:6px}}
+@media(max-width:600px){header{inset:max(16px,env(safe-area-inset-top)) 16px auto}nav,.brand{gap:8px}.brand{font-size:15px;letter-spacing:.08em}.brand span{font-size:21px}.brand svg{width:27px;height:27px}.round{min-height:38px;height:38px;font-size:14px}.round{width:38px}.paper{padding:26px 20px}.paper .main-action,.outline{padding:0 8px}#wish .main-action{padding:0 24px}.styles{gap:8px}.styles span{font-size:14px}.main-action{min-height:52px;font-size:17px;padding:0 23px}#light{min-width:230px}.star{font-size:16px}#home{bottom:max(10px,env(safe-area-inset-bottom))}.brand i{height:13px}.card-actions button{padding-inline:21px}#postcard{width:100%}}
+@media(max-width:365px){.brand svg,.brand i{display:none}.brand span{margin-right:3px}.address{font-size:15px}.star-heading{top:14%}h1 em{font-size:10px}}
 @media(max-height:640px){.main-action{min-height:45px;font-size:16px}.actions{top:70%}#home{min-height:34px;bottom:8px}.star-heading{top:14%}.star-heading h2{font-size:22px}.star-heading p{margin:0;font-size:14px}.star svg{width:32px;height:32px}.star{font-size:15px}.star-heading+.constellation{height:40%}.actions .sub{font-size:14px}.signature{font-size:15px}}
-@media(max-height:500px) and (orientation:landscape){header{top:8px;left:16px;right:16px}.invitation{top:39%}h1{width:58vh;margin:6px auto 0}.address,.signature{font-size:15px}.actions,#show .actions{top:77%;flex-direction:row;gap:16px}#show .actions{transform:translate(-50%,0)}.star-heading{top:12%;line-height:1.2}.star-heading p{display:none}#cluster{height:49%;top:21%}#home{left:10px;transform:none;font-size:13px}.card-actions{bottom:4%}#card-area{inset:3% 23% 19%}.brand{font-size:14px}.brand svg{display:none}#edit,.round{min-height:36px;height:36px}}
+@media(max-height:500px) and (orientation:landscape){header{top:8px;left:16px;right:16px}.invitation{top:39%}h1{width:58vh;margin:6px auto 0}.address,.signature{font-size:15px}.actions,#show .actions{top:77%;flex-direction:row;gap:16px}#show .actions{transform:translate(-50%,0)}.star-heading{top:12%;line-height:1.2}.star-heading p{display:none}#cluster{height:49%;top:21%}#home{left:10px;transform:none;font-size:13px}.card-actions{bottom:4%}#card-area{inset:3% 23% 19%}.brand{font-size:14px}.brand svg{display:none}.round{min-height:36px;height:36px}}
 
 
 dialog:not([open]){display:none}
@@ -117,7 +108,6 @@ dialog.legacy[open]{display:block;position:fixed;top:50%;left:50%;margin:0;trans
 <symbol id="music" viewBox="0 0 24 24"><path d="M8 18V6l12-3v13M8 9l12-3"/><ellipse cx="5.2" cy="18.4" rx="2.8" ry="2.4"/><ellipse cx="17.2" cy="16" rx="2.8" ry="2.4"/></symbol>
 <symbol id="pause" viewBox="0 0 24 24"><path d="M8.3 5v14M15.7 5v14" stroke-width="2.8"/></symbol>
 <symbol id="play" viewBox="0 0 24 24"><path d="M6 4l13 8-13 8z"/></symbol>
-<symbol id="pen" viewBox="0 0 24 24"><path d="M19 12v7q0 2-2 2H5q-2 0-2-2V7q0-2 2-2h7M8 16l1-4L19 2q1.5-1 3 2l-10 11zM17 4l3 3"/></symbol>
 <symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
 <symbol id="again" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 6M4 4v6h6"/></symbol>
 <symbol id="glint" viewBox="0 0 60 60"><path fill="currentColor" stroke="none" d="M30 0Q32 25 40 20L49 13L42 23Q39 28 60 30Q38 32 42 38L49 47L39 40Q32 35 30 60Q28 35 21 40L11 47L18 38Q22 32 0 30Q22 28 18 23L11 13L21 20Q28 25 30 0Z"/></symbol>
@@ -127,7 +117,6 @@ dialog.legacy[open]{display:block;position:fixed;top:50%;left:50%;margin:0;trans
 <header>
 <div class="brand" aria-label="2027 元旦"><svg><use href="#bloom"/></svg><span>2027</span><i></i>元旦</div>
 <nav>
-<button id="edit" aria-label="写祝福"><svg><use href="#pen"/></svg>写祝福</button>
 <button id="motion" class="round" aria-label="暂停动画" title="暂停动画"><svg><use href="#pause"/></svg></button>
 <button id="sound" class="round muted" aria-label="开启音效" title="开启音效"><svg><use href="#music"/></svg></button>
 </nav></header>
@@ -158,56 +147,11 @@ dialog.legacy[open]{display:block;position:fixed;top:50%;left:50%;margin:0;trans
 </main>
 <button id="home" class="sub" hidden>回到开场</button>
 <dialog id="wish" class="paper"><form method="dialog"><button class="close" aria-label="关闭"><svg><use href="#x"/></svg></button><svg class="sun"><use href="#bloom"/></svg><h2></h2><p></p><button class="main-action">收下祝福</button></form></dialog>
-<dialog id="writer" class="paper"><form id="compose">
-<div class="editor-head"><h2>写一份新年祝福</h2><button type="button" class="close" data-close aria-label="关闭"><svg><use href="#x"/></svg></button></div>
-<div class="names"><label>写给<input name="to" maxlength="20" placeholder="对方的称呼" required></label><label>署名<input name="from" maxlength="20" required></label></div>
-<div class="caption"><label for="bodytext">想对你说</label><select id="template" aria-label="选择祝福模板"><option value="">挑一句祝福</option></select></div>
-<textarea id="bodytext" name="body" maxlength="220" rows="4" required></textarea>
-<fieldset><legend>贺卡风格</legend><div class="styles">
-<label><input type="radio" name="style" value="0"><span>梦幻星空</span></label>
-<label><input type="radio" name="style" value="1"><span>喜庆红金</span></label>
-<label><input type="radio" name="style" value="2"><span>温暖手写</span></label>
-</div></fieldset>
-<details id="notes"><summary>修改星语与流星彩蛋</summary></details>
-<p class="tip">复制后可直接粘贴到微信，标题和网址各占一行。拿到链接的人都能看到祝福。</p>
-<div class="writer-actions"><button class="outline" type="submit" value="preview">预览祝福</button><button class="main-action" type="submit" value="copy">复制专属链接</button></div>
-</form></dialog>
 <dialog class="paper" id="copybox"><button class="close" data-close aria-label="关闭"><svg><use href="#x"/></svg></button><h2>分享祝福</h2><p>把下方的标题和网址一起发给亲友。</p><textarea readonly rows="5" aria-label="分享标题和专属链接"></textarea><button id="copyagain" class="main-action">复制标题和链接</button></dialog>
 <dialog id="big"><button class="round close" data-close aria-label="关闭"><svg><use href="#x"/></svg></button><p>长按或右键保存图片　<a id="download" download="新年快乐-2027.png">下载 PNG</a></p><img alt="新年贺卡大图"></dialog>
 <output id="toast" role="status" hidden></output>
 <script>
-// The portable build also works from a local file, without publishing personal content.
-function portableGift(url){
- const hash=new URL(url).hash
- if(!/^#gift=[a-zA-Z0-9_-]+$/.test(hash))return
- const page=portableTemplate.replace('<html lang="zh-CN"', '<html lang="zh-CN" data-present="'+hash+'"')
- const a=document.createElement('a')
- a.href=URL.createObjectURL(new Blob([page],{type:'text/html;charset=utf-8'}))
- a.download='您有一份新年祝福，请查收.html'
- document.body.appendChild(a);a.click();a.remove()
- setTimeout(()=>URL.revokeObjectURL(a.href),30000)
-}
-let portableTemplate
-if(location.protocol==='file:'){
- // Snapshot before either animation or recipient information has populated the DOM.
- document.addEventListener('DOMContentLoaded',()=>{
-   document.querySelector('[value="copy"]').textContent='导出祝福网页'
-   document.querySelector('#share').textContent='导出祝福网页'
-   document.querySelector('.tip').textContent='离线版可导出含祝福的网页文件，或在贺卡页保存图片。发布到网站后可复制专属链接。'
-   const details=document.createElement('details')
-   details.innerHTML='<summary>从旧链接读入祝福</summary><textarea rows="3" aria-label="旧链接" placeholder="粘贴带有 #gift= 的完整链接"></textarea><button type="button" class="outline">读入祝福</button><p role="status"></p>'
-   document.querySelector('#compose .tip').before(details)
-   details.querySelector('button').onclick=()=>{
-     const match=details.querySelector('textarea').value.match(/#gift=[A-Za-z0-9_-]+/)
-     const item=match&&unpack(match[0])
-     if(!item||item===defaults){details.querySelector('p').textContent='未读到完整的祝福，请检查链接。';return}
-     details.querySelector('textarea').value=''
-     details.querySelector('p').textContent=''
-     details.open=false
-     writer.close();restart(item);document.querySelector('#edit').click()
-   }
- })
-}
+// This standalone build is a read-only viewer.
 </script> <script>
 'use strict';
 const Night=(()=>{
@@ -641,12 +585,6 @@ return {set,stop,tap,toggleSound,sheets,refresh(){if(ready){guard();draw(0)}}}
 'use strict';
 const $=s=>document.querySelector(s)
 const shareTitle='您有一份新年祝福，请查收'
-const offline=location.protocol==='file:'&&typeof portableGift==='function'
-if(offline){
- const clean=document.documentElement.cloneNode(true)
- clean.removeAttribute('data-present')
- portableTemplate='<!doctype html>'+clean.outerHTML
-}
 document.title=shareTitle
 // Older mobile WebViews may support neither showModal nor form method=dialog.
 for(const box of document.querySelectorAll('dialog')){
@@ -657,19 +595,10 @@ for(const box of document.querySelectorAll('dialog')){
  const dismiss=box.querySelector('form[method=dialog]')
  if(dismiss)dismiss.onsubmit=e=>{e.preventDefault();box.close()}
 }
-const templates=[
- ['常常见面','新年快乐！希望今年我们说的每一句“改天见”，都能在日历上定下一个日子。一起吃顿饭，聊聊最近的小事，笑到忘了看时间。祝你在 2027 年过得开心，也过得自在。'],
- ['一句问候','新年快乐！'],
- ['一起出发','新年快乐！祝你在 2027 年，能去一直想去的地方，吃到惦记了好久的美食。哪天天气好，我们再约着出去走走，拍几张一看就想笑的照片。'],
- ['家常小事','新年快乐！新的一年，有好消息记得第一时间告诉我，遇到烦心事也可以来找我。等下次回家，咱们再去吃那几样最爱吃的。愿你平安顺心，天天有好心情。'],
- ['一份谢意','新年快乐！谢谢您这一年来的耐心指点。您说过的许多话，我一直记在心里。祝您和家人身体健康，万事顺心。愿您在忙碌之余，也常有闲暇，做些自己喜欢的事。'],
- ['久未相见','新年快乐！虽然最近见面的机会不多，偶尔碰到好玩的事，还是会想起你。希望新的一年，你身边常有好消息，我们也能找个时间坐下来，把攒了很久的话慢慢聊完。']
-]
 const names=['平安','健康','快乐','心愿','相伴','惊喜']
 const notes=['愿这一年，出门顺利，回家安心，每一天都平平安安。','愿每一餐都吃得香，每一晚都睡得好，醒来又是精神饱满的一天。','愿生活里多一些让人笑出声的小事，日子轻松，也有趣。','愿那些悄悄许下的心愿，在某个寻常的日子里有了回音。','愿开心的时候有人分享，疲惫的时候有人听你说说话。','愿新的一年，时常有好消息，也有不期而遇的小惊喜。']
 const luck=['再送你一个愿望，留给还没来得及许愿的那件事。','愿今年的相聚比约定的还要多。','愿你随手翻开新一年的日历，就有值得期待的日子。','愿下一次抬头看星星的时候，身旁正好有想念的人。']
 const defaults={to:'亲爱的朋友',from:'洪正清',body:'新年快乐！想送你一场烟花，也想和你约好，新的一年要常见面。愿你每次回家都有盏灯等你，每次出发都有值得期待的事。希望 2027 年，你我都有许多好消息可以分享。',theme:0,notes:[...notes],extra:''}
-const writer=$('#writer'),form=$('#compose'),field=key=>form.elements.namedItem(key)
 let draft,paused=matchMedia('(prefers-reduced-motion: reduce)').matches,sound=false,lucky=-1,timer
 function notify(message){
  const o=$('#toast');o.textContent=message;o.hidden=false;clearTimeout(timer);timer=setTimeout(()=>o.hidden=true,3100)
@@ -742,22 +671,6 @@ $('#lucky').onclick=()=>{
  lucky=lucky<0?Math.floor(Math.random()*luck.length):(lucky+1+Math.floor(Math.random()*(luck.length-1)))%luck.length
  wish('流星捎来一句话',draft.extra||luck[lucky])
 }
-templates.forEach(([name],i)=>$('#template').add(new Option(name,String(i))))
-$('#template').onchange=e=>{
- if(e.target.value!=='')field('body').value=templates[Number(e.target.value)][1]
- e.target.value=''
-}
-;[...names,'流星彩蛋'].forEach((s,i)=>{
- const label=document.createElement('label');label.textContent=s
- const n=document.createElement('textarea');n.maxLength=60;n.name='note'+i;n.rows=2;n.placeholder=i===6?'留空时随机出现一句祝福':'留空恢复默认祝福'
- label.append(n);$('#notes').append(label)
-})
-$('#edit').onclick=()=>{
- for(const p of ['to','from','body'])field(p).value=draft[p]
- field('style').value=draft.theme
- draft.notes.forEach((s,i)=>field('note'+i).value=s);field('note6').value=draft.extra
- $('#notes').open=false;writer.showModal();writer.scrollTop=0
-}
 function shareMessage(url){return shareTitle+'\n'+url}
 function copyFallback(message){
  const box=$('#copybox'),input=$('#copybox textarea')
@@ -779,33 +692,12 @@ async function copyMessage(message){
  }
 }
 function copyLink(url){
- if(offline){portableGift(url);return}
  return copyMessage(shareMessage(url))
 }
 $('#copyagain').onclick=()=>copyMessage($('#copybox textarea').value)
-let lastSubmit
-for(const button of form.querySelectorAll('button[type=submit]')){
- button.onclick=()=>{lastSubmit=button;setTimeout(()=>{lastSubmit=null},0)}
-}
-form.onsubmit=e=>{
- e.preventDefault()
- const val=n=>field(n).value.replace(/\t/g,' ').replace(/[\x00-\x08\x0b-\x1f\u202a-\u202e\u2066-\u2069]/g,'').trim()
- for(const key of ['to','from','body']){
-   const el=field(key)
-   if(!val(key)||key==='body'&&val(key).split('\n').length>9){
-    el.setCustomValidity(!val(key)?'请填写这一项':'请把手动换行减少到 8 次以内');el.reportValidity();el.setCustomValidity('');return
-   }
- }
- const d={to:val('to'),from:val('from'),body:val('body'),theme:Number(val('style')),notes:notes.map((s,i)=>val('note'+i)||s),extra:val('note6')}
- const url=address(d)
- writer.close();restart(d)
- try{history.replaceState(null,'',url)}catch{}
- const submitted=e.submitter||lastSubmit
- if(submitted&&submitted.value==='copy')copyLink(url)
-}
 $('#share').onclick=async()=>{
  const url=address(draft)
- if(offline||/MicroMessenger/i.test(navigator.userAgent))return copyLink(url)
+ if(/MicroMessenger/i.test(navigator.userAgent))return copyLink(url)
  if(navigator.share){
    try{await navigator.share({title:shareTitle,text:shareTitle,url});return}
    catch(e){if(e.name==='AbortError')return}
